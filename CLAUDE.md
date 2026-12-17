@@ -20,19 +20,24 @@ claras, objetivos de curto e longo prazo e boa experiência social.
 Não usar mecânicas predatórias, recompensas enganosas ou compras aleatórias pagas
 sem verificar as regras aplicáveis do Roblox.
 
-## As três funções
+## A equipe
 
-**PC 1 — Diretor / CTO.** Coordena, define arquitetura, administra o GitHub, escreve
-a documentação oficial, organiza tarefas, revisa alterações e desenvolve o Control
-Center.
+O projeto tem duas pessoas, cada uma com seu próprio Claude, em computadores
+diferentes.
 
-**PC 2 — Programador.** Roblox Studio, Luau, sistemas de mineração, inventário,
+**PC 1 — Arte e coordenação.** Blender, modelagem 3D, texturas, cenários, minérios,
+picaretas, mochilas, pets, interface visual e identidade visual. Também é dono do
+repositório: coordena, revisa, aprova merges em `main` e mantém a documentação.
+
+**PC 2 — Desenvolvimento.** Roblox Studio, Luau, sistemas de mineração, inventário,
 economia, loja, multiplayer, integração e correção de bugs.
 
-**PC 3 — Designer.** Blender, modelagem 3D, cenários, minérios, picaretas, mochilas,
-pets, interface visual e identidade visual do jogo.
+O fluxo é: o PC 2 desenvolve os sistemas com blocos simples; o PC 1 substitui por
+modelos, texturas e acabamento visual.
 
-Cada agente respeita sua função e não assume o trabalho dos outros sem autorização.
+Cada agente respeita sua função. O PC 2 não perde tempo com arte; o PC 1 não
+reescreve os sistemas do outro. Nenhum dos dois altera arquivo do outro sem
+verificar o trabalho em andamento.
 
 ## Regras de branch
 

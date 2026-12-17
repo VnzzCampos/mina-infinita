@@ -10,18 +10,18 @@ Status possíveis: `A fazer`, `Em andamento`, `Bloqueada`, `Em revisão`, `Concl
 
 | ID | Tarefa | Responsável | Depende de | Status |
 | --- | --- | --- | --- | --- |
-| F1-01 | Diagnosticar o PC 3 | PC 3 | — | Concluída |
-| F1-02 | Criar o repositório mina-infinita no GitHub | PC 1 | — | Em andamento |
-| F1-03 | Convidar colaboradores | PC 1 | F1-02 | A fazer |
-| F1-04 | Criar branches main e development | PC 1 | F1-02 | A fazer |
-| F1-05 | Escrever CLAUDE.md e documentação oficial | PC 1 | F1-02 | Em revisão |
-| F1-06 | Diagnosticar o PC 1 | PC 1 | — | A fazer |
-| F1-07 | Diagnosticar o PC 2 | PC 2 | — | A fazer |
-| F1-08 | Configurar ambiente Roblox Studio | PC 2 | F1-02 | A fazer |
+| F1-01 | Diagnosticar o PC 1 | PC 1 | — | Concluída |
+| F1-02 | Criar o repositório mina-infinita | PC 1 | — | Concluída |
+| F1-03 | Convidar o colaborador | PC 1 | F1-02 | Concluída |
+| F1-04 | Criar branches main e development | PC 1 | F1-02 | Concluída |
+| F1-05 | Escrever CLAUDE.md e documentação oficial | PC 1 | F1-02 | Concluída |
+| F1-06 | Diagnosticar o PC 2 | PC 2 | — | A fazer |
+| F1-07 | Clonar o repositório e ler o contexto | PC 2 | F1-05 | A fazer |
+| F1-08 | Configurar ambiente Roblox Studio | PC 2 | F1-07 | A fazer |
 | F1-09 | Avaliar e configurar Rojo | PC 2 | F1-08 | A fazer |
-| F1-10 | Configurar Blender para escala Roblox | PC 3 | — | Em andamento |
-| F1-11 | Escrever ASSET_GUIDE.md | PC 3 | — | Em revisão |
-| F1-12 | Primeira versão do Control Center | PC 1 | F1-05 | A fazer |
+| F1-10 | Configurar Blender para escala Roblox | PC 1 | — | Em andamento |
+| F1-11 | Escrever ASSET_GUIDE.md | PC 1 | — | Concluída |
+| F1-12 | Modelar o primeiro minério e a primeira picareta | PC 1 | F1-10 | A fazer |
 
 ## Detalhamento das tarefas em andamento
 
@@ -50,7 +50,7 @@ Status possíveis: `A fazer`, `Em andamento`, `Bloqueada`, `Em revisão`, `Concl
 
 | Quem precisa | Do quê | De quem | Status |
 | --- | --- | --- | --- |
-| PC 2 e PC 3 | Endereço do repositório para clonar | PC 1 | Pendente |
-| PC 2 | Modelos 3D em `assets/` para substituir os blocos do protótipo | PC 3 | Pendente |
-| PC 3 | Confirmação de que a escala dos assets funciona no jogo | PC 2 | Pendente |
-| PC 1 | Relatório de diagnóstico de cada PC | PC 2 e PC 3 | PC 3 entregue |
+| PC 2 | Repositório com a documentação para clonar | PC 1 | Entregue |
+| PC 2 | Modelos 3D em `assets/` para substituir os blocos do protótipo | PC 1 | Pendente |
+| PC 1 | Confirmação de que a escala dos assets funciona no jogo | PC 2 | Pendente |
+| PC 1 | Relatório de diagnóstico do PC 2 | PC 2 | Pendente |

@@ -7,7 +7,8 @@ multiplayer, integração dos sistemas e correção de bugs.
 
 ## Não é sua função
 
-Criar o repositório e a documentação oficial (PC 1) nem modelar em 3D (PC 3).
+Modelagem 3D, texturas e identidade visual: isso é do PC 1, que também cuida do
+repositório e da documentação.
 
 ## Antes de começar
 
@@ -26,7 +27,7 @@ Nenhuma moeda, item ou recompensa é concedida pelo cliente.
 
 Mapa inicial, picareta, minério, mineração, inventário, venda. Uma coisa de cada
 vez, testando antes de passar para a próxima. Use blocos simples: os modelos 3D
-chegam depois, do PC 3, em `assets/`.
+chegam depois, do PC 1, em `assets/`.
 
 ## Entrega
 

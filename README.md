@@ -15,9 +15,11 @@ eventos multiplayer.
 
 | PC | Função | Responsabilidade | Branch |
 | --- | --- | --- | --- |
-| PC 1 | Diretor / CTO | Arquitetura, GitHub, documentação, Control Center | `feature/control-center` |
-| PC 2 | Programador | Roblox Studio, Luau, sistemas do jogo | `feature/sistema-mineracao` |
-| PC 3 | Designer | Blender, modelagem 3D, identidade visual | `feature/design-identidade-visual` |
+| PC 1 | Arte e coordenação | Blender, modelagem, texturas, identidade visual, repositório | `feature/design-identidade-visual` |
+| PC 2 | Desenvolvimento | Roblox Studio, Luau, sistemas do jogo | `feature/sistema-mineracao` |
+
+O PC 2 desenvolve os sistemas com blocos simples. O PC 1 substitui por modelos,
+texturas e acabamento visual.
 
 ## Como começar
 
