@@ -19,9 +19,10 @@ Status possíveis: `A fazer`, `Em andamento`, `Bloqueada`, `Em revisão`, `Concl
 | F1-07 | Clonar o repositório e ler o contexto | PC 2 | F1-05 | A fazer |
 | F1-08 | Configurar ambiente Roblox Studio | PC 2 | F1-07 | A fazer |
 | F1-09 | Avaliar e configurar Rojo | PC 2 | F1-08 | A fazer |
-| F1-10 | Configurar Blender para escala Roblox | PC 1 | — | Em andamento |
+| F1-10 | Configurar Blender para escala Roblox | PC 1 | — | Concluída |
 | F1-11 | Escrever ASSET_GUIDE.md | PC 1 | — | Concluída |
-| F1-12 | Modelar o primeiro minério e a primeira picareta | PC 1 | F1-10 | A fazer |
+| F1-12 | Modelar o primeiro minério e a primeira picareta | PC 1 | F1-10 | Em revisão |
+| F1-13 | Conferir a escala dos assets dentro do Roblox Studio | PC 2 | F1-12 | A fazer |
 
 ## Detalhamento das tarefas em andamento
 
@@ -51,6 +52,6 @@ Status possíveis: `A fazer`, `Em andamento`, `Bloqueada`, `Em revisão`, `Concl
 | Quem precisa | Do quê | De quem | Status |
 | --- | --- | --- | --- |
 | PC 2 | Repositório com a documentação para clonar | PC 1 | Entregue |
-| PC 2 | Modelos 3D em `assets/` para substituir os blocos do protótipo | PC 1 | Pendente |
-| PC 1 | Confirmação de que a escala dos assets funciona no jogo | PC 2 | Pendente |
+| PC 2 | Modelos 3D em `assets/` para substituir os blocos do protótipo | PC 1 | Primeiros 4 entregues |
+| PC 1 | Importar Test_Escala_4studs.fbx e confirmar que mede 4x4x4 studs | PC 2 | **Pendente — bloqueia o resto da arte** |
 | PC 1 | Relatório de diagnóstico do PC 2 | PC 2 | Pendente |

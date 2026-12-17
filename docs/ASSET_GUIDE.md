@@ -56,8 +56,10 @@ Se um asset estourar o máximo, simplifique a malha — não aumente o orçament
 
 - **Uma cor sólida por face, sem textura**, sempre que possível. O estilo do jogo
   depende de cor chapada e silhueta, não de detalhe de textura.
-- No máximo **1 material por asset**. Mais de um material divide o mesh na
-  importação e complica o trabalho do PC 2.
+- **1 material por objeto.** Um asset pode ter 2 ou 3 objetos quando precisar de
+  cores diferentes: o minério é `_Rocha` + `_Veios`, a picareta é `_Cabo` +
+  `_Cabeca`. Cada objeto vira um MeshPart de cor sólida no Roblox, e o PC 2 pode
+  trocar material e cor de cada parte sem mexer no modelo.
 - Minério raro pode ter parte emissiva, feita no Studio com `Neon`, não no Blender.
 - Não use textura de 4K. Se precisar de textura, 512 px resolve quase tudo aqui.
 
@@ -105,7 +107,22 @@ assets/UI/            ícones e elementos de interface
 O `.blend` é a fonte e **sempre** vai junto do arquivo exportado. Sem o `.blend`
 ninguém consegue corrigir o modelo depois.
 
-## 7. Checklist de entrega de um asset
+## 7. Como os assets são gerados
+
+Os modelos são feitos por script Python no Blender, não à mão. Os scripts ficam em
+`assets/Blender/`:
+
+- `gerar_assets.py` — minérios e o cubo de teste de escala
+- `gerar_v3.py` — picareta
+- `render.py` — gera a imagem de preview de um `.blend`
+
+Rodar: `blender --background --python assets/Blender/gerar_assets.py -- --out PASTA`
+
+Vantagem: mudar a proporção de um minério é mudar um número e rodar de novo, em vez
+de remodelar. Os `.blend` continuam sendo salvos e podem ser editados à mão
+normalmente.
+
+## 8. Checklist de entrega de um asset
 
 Um asset só está pronto quando todos estes itens estão verdadeiros:
 
