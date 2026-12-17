@@ -1,0 +1,28 @@
+{
+  "name": "MinaInfinita",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Shared": { "$path": "src/ReplicatedStorage" }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": { "$path": "src/ServerScriptService" }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": { "$path": "src/StarterPlayer" }
+      }
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "UI": { "$path": "src/StarterGui" }
+    },
+    "Workspace":  { "$className": "Workspace", "$properties": { "FilteringEnabled": true } },
+    "Lighting":   { "$className": "Lighting" },
+    "SoundService": { "$className": "SoundService" }
+  }
+}

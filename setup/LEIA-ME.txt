@@ -1,0 +1,22 @@
+MINA INFINITA - Scripts de configuracao
+=======================================
+
+Repositorio do projeto:
+https://github.com/VnzzCampos/mina-infinita
+
+Rode nesta ordem, dando DUPLO CLIQUE em cada um:
+
+1) 0-DIAGNOSTICO.bat
+   Verifica quais ferramentas estao instaladas neste computador e salva o
+   resultado em diagnostico.txt. O arquivo abre sozinho no Bloco de Notas.
+   Cole o conteudo no Claude.
+
+2) 1-INICIAR-GIT.bat
+   Cria o repositorio Git local, faz o primeiro commit e cria as branches
+   main e development. Vai perguntar seu nome e seu email do GitHub.
+
+3) 2-CONECTAR-GITHUB.bat
+   Envia o projeto para o GitHub. Vai pedir confirmacao antes de enviar.
+   Se o Git pedir login, autorize na janela que abrir e rode de novo.
+
+Nenhum desses scripts apaga arquivos.

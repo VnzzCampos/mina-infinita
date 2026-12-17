@@ -1,0 +1,29 @@
+# Blender
+*.blend1
+*.blend2
+*.blend@
+blender_autosave/
+
+# Roblox
+*.rbxlx.lock
+*.rbxl.lock
+sourcemap.json
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporários
+*.tmp
+*.log
+/setup/diagnostico.txt
