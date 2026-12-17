@@ -21,8 +21,9 @@ Status possíveis: `A fazer`, `Em andamento`, `Bloqueada`, `Em revisão`, `Concl
 | F1-09 | Avaliar e configurar Rojo | PC 2 | F1-08 | A fazer |
 | F1-10 | Configurar Blender para escala Roblox | PC 1 | — | Concluída |
 | F1-11 | Escrever ASSET_GUIDE.md | PC 1 | — | Concluída |
-| F1-12 | Modelar o primeiro minério e a primeira picareta | PC 1 | F1-10 | Em revisão |
-| F1-13 | Conferir a escala dos assets dentro do Roblox Studio | PC 2 | F1-12 | A fazer |
+| F1-12 | Modelar o primeiro minério e a primeira picareta | PC 1 | F1-10 | Concluída |
+| F1-13 | Conferir a escala dos assets no Roblox Studio | PC 1 | F1-12 | Concluída |
+| F1-14 | Script de paleta e solda para assets importados | PC 1 | F1-13 | Concluída |
 
 ## Detalhamento das tarefas em andamento
 
@@ -53,5 +54,6 @@ Status possíveis: `A fazer`, `Em andamento`, `Bloqueada`, `Em revisão`, `Concl
 | --- | --- | --- | --- |
 | PC 2 | Repositório com a documentação para clonar | PC 1 | Entregue |
 | PC 2 | Modelos 3D em `assets/` para substituir os blocos do protótipo | PC 1 | Primeiros 4 entregues |
-| PC 1 | Importar Test_Escala_4studs.fbx e confirmar que mede 4x4x4 studs | PC 2 | **Pendente — bloqueia o resto da arte** |
+| PC 1 | Confirmar escala no Studio | PC 1 | Confirmado: 4.000 x 4.000 x 4.000 studs |
+| PC 2 | Rodar `assets/aplicar-paleta.luau` depois de cada import de FBX | PC 1 | Script entregue |
 | PC 1 | Relatório de diagnóstico do PC 2 | PC 2 | Pendente |

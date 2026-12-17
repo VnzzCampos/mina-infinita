@@ -107,7 +107,24 @@ assets/UI/            ícones e elementos de interface
 O `.blend` é a fonte e **sempre** vai junto do arquivo exportado. Sem o `.blend`
 ninguém consegue corrigir o modelo depois.
 
-## 7. Como os assets são gerados
+## 7. Depois de importar no Studio: aplicar a paleta
+
+**O importador de FBX do Roblox não traz as cores do Blender.** Toda MeshPart
+chega branca. Isso é esperado, não é erro de modelagem.
+
+Por isso cada asset é exportado com **uma MeshPart por cor**, e a cor real é
+aplicada no Studio pelo script `assets/aplicar-paleta.luau`. Cole ele na barra de
+comandos do Studio depois de importar: ele aplica cor, material e solda as peças
+do modelo, e define a PrimaryPart.
+
+Outra consequência do import: as peças vêm **soltas**, sem solda. Sem isso o
+modelo se desmonta ao primeiro movimento. O script resolve os dois de uma vez.
+
+Evite o material `Metal` do Roblox em peças grandes: ele reflete o céu inteiro e
+destrói a leitura low poly. Use `SmoothPlastic` com `Reflectance` baixa, `Slate`
+para rocha e `Neon` só nos cristais.
+
+## 8. Como os assets são gerados
 
 Os modelos são feitos por script Python no Blender, não à mão. Os scripts ficam em
 `assets/Blender/`:
@@ -122,7 +139,7 @@ Vantagem: mudar a proporção de um minério é mudar um número e rodar de novo
 de remodelar. Os `.blend` continuam sendo salvos e podem ser editados à mão
 normalmente.
 
-## 8. Checklist de entrega de um asset
+## 9. Checklist de entrega de um asset
 
 Um asset só está pronto quando todos estes itens estão verdadeiros:
 
@@ -132,7 +149,8 @@ Um asset só está pronto quando todos estes itens estão verdadeiros:
 - [ ] Origem no ponto certo
 - [ ] Nome no padrão, sem acento nem espaço
 - [ ] `.blend` e `.fbx` salvos na pasta correta
-- [ ] Importado no Roblox Studio e conferido na escala certa, ao lado de um avatar
+- [ ] Importado no Roblox Studio, com a paleta aplicada, e conferido na escala certa
+- [ ] Nome da peça incluído em `assets/aplicar-paleta.luau`
 - [ ] Registrado em `docs/CHANGELOG.md`
 
 Não marque um asset como concluído sem ter visto ele dentro do Roblox Studio.
